@@ -237577,16 +237577,15 @@
     "location": "Alcobendas, Community of Madrid, Spain",
     "url": "https://es.linkedin.com/jobs/view/responsable-de-calidad-y-mejora-continua-at-digi-spain-telecom-4495289734",
     "visited": "yes",
-    "matches_requirements": "error",
-    "reason": "Page load or parsing error.",
+    "matches_requirements": "no",
+    "reason": "The job is located in Spain, which violates the requirement that roles outside Finland must be fully remote and accessible to someone living in Finland.",
     "id": "2310cde2",
     "source": "linkedin_ww_remote_quality_manager_p2",
     "added_at": "2026-11-28T00:49:49+02:00",
     "posted_date": "N/A",
     "deadline": "N/A",
     "description_file": null,
-    "error_attempts": 1,
-    "last_error_at": "2026-11-28T00:50:54+02:00"
+    "eval_model": "gemini/gemini-3.1-flash-lite"
   },
   {
     "title": "Manager QA/QC (site)",
